@@ -1,3 +1,4 @@
+# KR2: Yakushin
 import os
 import socket
 
